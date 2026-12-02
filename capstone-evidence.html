@@ -8,18 +8,28 @@
     <body>
         <header>
             <h1>GIT 337 Final Capstone Evidence</h1>
-            <p>Replace every bracketed prompt. Keep this concise and export it as one PDF for Canvas.</p>
+            <p>The Fungi Field Guide</p>
         </header>
         <main>
             <section>
                 <h2>1. Project and URLs</h2>
                 <dl>
                     <dt>Project, audience, and purpose</dt>
-                    <dd>[Two or three sentences]</dd>
+                    <dd>
+                        The Fungi Field Guide is an educational website designed for 
+                        beginner nature enthusiasts, hikers, and anyone interested in learning 
+                        about fungi. Its purpose is to introduce visitors to different mushroom 
+                        species, explain their role in forest ecosystems, and encourage responsible 
+                        observation.
+                    </dd>
                     <dt>Priority tasks</dt>
-                    <dd>[Two or three tasks]</dd>
+                    <dd>
+                        Explore mushroom species and their characteristics, learn 
+                        about the ecological importance of fungi, and use a field journal 
+                        to document observations. 
+                    </dd>
                     <dt>Pages</dt>
-                    <dd>[Three or four page names]</dd>
+                    <dd>Home, Species Library, Forest Ecology, and Field Journal.</dd>
                     <dt>Repository</dt>
                     <dd>[URL]</dd>
                     <dt>Published site</dt>
@@ -33,25 +43,134 @@
                 <table>
                     <thead>
                         <tr>
-                            <th>Requirement</th>
-                            <th>Location</th>
-                            <th>Purpose</th>
-                            <th>Reuse decision</th>
+                            <th scope="col">Requirement</th>
+                            <th scope="col">Location</th>
+                            <th scope="col">Purpose</th>
+                            <th scope="col">Reuse decision</th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr>
-                            <td>[Course component]</td>
-                            <td>[Page/component/file]</td>
-                            <td>[Why it belongs]</td>
-                            <td>[Adapt, refactor, replace, omit, or new]</td>
+                            <td>Semantic structure and content</td>
+                            <td>All four HTML pages</td>
+                            <td>
+                                Organize educational content with meaningful 
+                                headings, landmarks, and descriptive links.
+                            </td>
+                            <td>Adapt from previous projects.</td>
+                        </tr>
+
+                        <tr>
+                            <td>Shared design systems</td>
+                            <td>css/styles.css</td>
+                            <td>
+                                Maintain consistent colors, typography, spacing, and reusable components.
+                            </td>
+                            <td>Refactor previous CSS</td>
+                        </tr>
+
+                        <tr>
+                            <td>Figure and captions</td>
+                            <td>Species Library</td>
+                            <td>
+                                Present mushroom photographs with descriptive captions.
+                            </td>
+                            <td>Adapt from Postmarked</td>
+                        </tr>
+
+                        <tr>
+                            <td>Accessible data table</td>
+                            <td>Species Library</td>
+                            <td>
+                                Compare mushroom characteristics in an organized, readable format.
+                            </td>
+                            <td>Adapt from Postmarked</td>
+                        </tr>
+
+                        <tr>
+                            <td>Accessible form</td>
+                            <td>Field Journal</td>
+                            <td>
+                                Allow visitors to document mushroom observations with 
+                                clear labels and guidance.
+                            </td>
+                            <td>New</td>
+                        </tr>
+
+                        <tr>
+                            <td>Original or substantially edited SVG</td>
+                            <td>Forest Ecology</td>
+                            <td>
+                                Illustrate mushroom anatomy and help visitors understand 
+                                fungal structures. 
+                            </td>
+                            <td>Adapt techniques from Postmarked</td>
+                        </tr>
+
+                        <tr>
+                            <td>Responsive navigation and layout</td>
+                            <td>All four HTML pages</td>
+                            <td>
+                                Provide accessible navigation and readable layout 
+                                on a mobile and desktop screens.
+                            </td>
+                            <td>Refactor from Birds of a Feather</td>
+                        </tr>
+                        <tr>
+                            <td>Positioning and layering</td>
+                            <td>Home</td>
+                            <td>
+                                Position introductory content and decorative 
+                                elements without obscuring information.
+                            </td>
+                            <td>Adapt from Postmarked</td>
+                        </tr>
+                        <tr>
+                            <td>CSS shape or clipped treatment</td>
+                            <td>Species Library</td>
+                            <td>
+                                Use a botanical-inspired image treatment that
+                                supports the field guide aesthetic.
+                            </td>
+                            <td>Adapt from Postmarked</td>
+                        </tr>
+
+                        <tr>
+                            <td>Purposeful effect and reduced motion</td>
+                            <td>Home and shared CSS</td>
+                            <td>
+                                Provide subtle interaction feedback while 
+                                respecting reduced-motion preferences.
+                            </td>
+                            <td>Adapted from The Midnight Observatory</td>
+                        </tr>
+
+                        <tr>
+                            <td>Testing and publication</td>
+                            <td>GitHub Pages and evidence document</td>
+                            <td>
+                                Verify accessibility, responsiveness, working links,
+                                and published functionality.
+                            </td>
+                            <td>New testing for the capstone.</td>
+                        </tr>
+
+                        <tr>
+                            <td>Documentation and code defense</td>
+                            <td>README.md and final evidence PDF</td>
+                            <td>
+                                Explain design decisions, document sources, testing results, 
+                                repairs, and AI assistance.
+                            </td>
+                            <td>Adapt documentation practices</td>
                         </tr>
                     </tbody>
                 </table>
-                <p>Add enough rows to locate semantic structure, the design system, figure, table, form, SVG, navigation/layout, positioning/layering, shape, effect/motion, testing, and documentation.</p>
             </section>
+
             <section>
                 <h2>3. Focused Release Check</h2>
+
                 <ul>
                     <li>HTML and CSS validation: [result]</li>
                     <li>Published links and assets: [result]</li>
@@ -62,18 +181,34 @@
                     <li>Two current browsers: [result]</li>
                 </ul>
             </section>
+
             <section>
                 <h2>4. Three Findings and Repairs</h2>
                 <table>
                     <thead>
                         <tr>
-                            <th>Finding and condition</th>
-                            <th>Impact</th>
-                            <th>Repair</th>
-                            <th>Exact retest and result</th>
+                            <th scope="col">Finding and condition</th>
+                            <th scope="col">Impact</th>
+                            <th scope="col">Repair</th>
+                            <th scope="col">Exact retest and result</th>
                         </tr>
                     </thead>
+
                     <tbody>
+                        <tr>
+                            <td>[What happened and under which condition]</td>
+                            <td>[Affected content, task, or user]</td>
+                            <td>[What changed]</td>
+                            <td>[Repeated condition and observed result]</td>
+                        </tr>
+
+                        <tr>
+                            <td>[What happened and under which condition]</td>
+                            <td>[Affected content, task, or user]</td>
+                            <td>[What changed]</td>
+                            <td>[Repeated condition and observed result]</td>
+                        </tr>
+
                         <tr>
                             <td>[What happened and under which condition]</td>
                             <td>[Affected content, task, or user]</td>
@@ -82,17 +217,31 @@
                         </tr>
                     </tbody>
                 </table>
-                <p>Add two more rows.</p>
             </section>
+
             <section>
                 <h2>5. Screenshots</h2>
-                <p>[Insert two or three labeled screenshots. Connect each screenshot to a requirement, test, or repair.]</p>
+
+                <p>
+                    [Insert two or three labeled screenshots.
+                     Connect each screenshot to a requirement, test, or repair.]
+                </p>
             </section>
+
             <section>
                 <h2>6. Sources, Assets, and AI</h2>
-                <p><strong>MDN/official sources:</strong> [Concise list with links]</p>
-                <p><strong>Assets and licenses:</strong> [Asset, creator, source, license/permission, and modification]</p>
-                <p><strong>AI disclosure:</strong> [State “No generative AI was used,” or document the tool, purpose, meaningful assistance, verification, and final decision.]</p>
+                <p>
+                    <strong>MDN/official sources:</strong>
+                    [Concise list with links]
+                </p>
+                <p>
+                    <strong>Assets and licenses:</strong>
+                    [Asset, creator, source, license/permission, and modification]
+                </p>
+                <p>
+                    <strong>AI disclosure:</strong>
+                    [State “No generative AI was used,” or document the tool, purpose, meaningful assistance, verification, and final decision.]
+                </p>
             </section>
         </main>
     </body>
