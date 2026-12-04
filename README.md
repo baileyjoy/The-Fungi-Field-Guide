@@ -76,6 +76,13 @@ The Fungi Field Guide is a four page educational website for beginners intereste
 - Added a Mycelium section to the Forest Ecology page.
 - Used semantic HTML and aria-labelledby the connect the section to its heading.
 
+- Added the Fungi and Trees section to the Forest Ecology page.
+- Used semantic sections and matching aria-labelledby attributes.
+
+- Added an accessible comparison table to the Forest Ecology page.
+- Included a table caption, row and column headers.
+- Added a wrapper to support responsive table styling.
+
  # --- Testing ---
 Testing will be documented as the website is developed.
 
