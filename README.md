@@ -22,9 +22,16 @@ The Fungi Field Guide is a four page educational website for beginners intereste
 
  - Created the homepage using semantic HTML.
  - Adapted the navigation structure from my Module 5 Birds of a Feather project.
+
  - Added a skip link and current-page indicator for accessibility.
  - Added introduction content and links to the three other web pages.
  - Connected the homepage to the shared CSS and JavaScript files.
+
+ - Created a shared CSS design system with forest green, sage, parchment, and rust colors.
+ - Added responsive typography, spacing, and reusable styles.
+ - Styled the homepage her, navigation, action link, and exploration cards.
+ - Adapted CSS layout techniques from Postmarked and interaction states from The Midnight Observatory. 
+ - Added visible keyboard focus indicators and reduced-motion support.
 
  # --- Testing ---
 Testing will be documented as the website is developed.
