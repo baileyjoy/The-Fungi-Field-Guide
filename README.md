@@ -33,6 +33,9 @@ The Fungi Field Guide is a four page educational website for beginners intereste
  - Adapted CSS layout techniques from Postmarked and interaction states from The Midnight Observatory. 
  - Added visible keyboard focus indicators and reduced-motion support.
 
+ -Expanded the color palette with mushroom red, burgundy, and golden ochre.
+ - Added accent colors to the homepage, action link, section heading, and cards.
+
  # --- Testing ---
 Testing will be documented as the website is developed.
 

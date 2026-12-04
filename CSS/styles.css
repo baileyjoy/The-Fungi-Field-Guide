@@ -322,3 +322,45 @@ main section {
     border-top: 5px solid var(--rust);
     text-align: center;
 }
+
+/* Desktop layout */
+@media (min-width: 52rem) {
+    .site-header {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .js .menu-button {
+        display: none;
+    }
+
+    .nav-list,
+    .js .nav-list[data-open="false"],
+    .js .nav-list[data-open="true"] {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .explore-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+/* Reduced-motion accessibility */
+@media(prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .action {
+        transition: none;
+    }
+
+    .action:hover,
+    .action:active {
+        transform: none;
+    }
+}
+
