@@ -47,6 +47,24 @@ The Fungi Field Guide is a four page educational website for beginners intereste
 - Reused the shared header, nav, skip link, and footer.
 - Added a safety reminder about observing wild mushrooms.
 
+- Created the Species Library page (species.html).
+- Added the page heading "Meet the Mushrooms."
+- Added six mushroom species:
+  - Fly Agaric
+  - Lion's Mane
+  - Turkey Tail
+  - Golden Chanterelle
+  - Morel
+  - Jack-o'-Lantern
+- Included scientific names, appearances, habitats,
+  toxicity information, and interesting facts.
+- Added mushroom photographs to the images folder.
+- Added descriptive alt text to the photographs.
+- Added width, height, and lazy-loading attributes
+  to the images.
+- Included a mushroom safety reminder.
+- Reused the site's navigation, skip link, and footer.
+
  # --- Testing ---
 Testing will be documented as the website is developed.
 
