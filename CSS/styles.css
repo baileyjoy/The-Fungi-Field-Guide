@@ -79,12 +79,12 @@ img, svg {
 /* Skip link */
 .skip-link {
     position: absolute;
-    top: -6px;
+    top: -6rem;
     left: 0.5rem;
-    background-color: var(--surface);
+    z-index: 20;
+    padding: 0.75rem;
+    background: var(--parchment);
     color: var(--ink);
-    padding: 0.75rem 1rem;
-    z-index: 100;
 }
 
 .skip-link:focus {

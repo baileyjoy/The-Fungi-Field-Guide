@@ -36,7 +36,19 @@ The Fungi Field Guide is a four page educational website for beginners intereste
  -Expanded the color palette with mushroom red, burgundy, and golden ochre.
  - Added accent colors to the homepage, action link, section heading, and cards.
 
+-Adapted the JS navigation from my Module 5 Birds of a Feather project.
+- Added menu open and close function.
+- Added Escape key support and returned keyboard focus to the Menu button.
+- Tested navigation at narrow and wide view ports.
+- Confirmed navigation links remain visible without JS
+
  # --- Testing ---
 Testing will be documented as the website is developed.
+
+# --- Accessibility Testing - Skip Link
+ - Issue found: the skip to main content link was visible when the page loaded.
+ - Fix: Updated the CSS to visually hide the link until it receives keyboard focus.
+ - Retest: Confirmed the link is hidden during normal browsing and appears when focused.
+ Result: Pass
 
 # --- AI Disclosure ---
