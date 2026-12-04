@@ -42,6 +42,11 @@ The Fungi Field Guide is a four page educational website for beginners intereste
 - Tested navigation at narrow and wide view ports.
 - Confirmed navigation links remain visible without JS
 
+- Crated the Species Library page using semantic HTML.
+- Added three mushroom species with scientific names and habitat information.
+- Reused the shared header, nav, skip link, and footer.
+- Added a safety reminder about observing wild mushrooms.
+
  # --- Testing ---
 Testing will be documented as the website is developed.
 
