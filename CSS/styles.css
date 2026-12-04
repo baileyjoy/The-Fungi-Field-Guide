@@ -314,6 +314,61 @@ main section {
     color: var(--rust);
 }
 
+.page-intro .eyebrow {
+    color: var(--burgundy);
+}
+
+/* Species Library */
+
+.species-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+    max-width: 65rem;
+    margin-inline: 2rem auto;
+}
+
+@media (max-width: 48rem) {
+    .species-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 36rem) {
+    .species-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.species-card {
+    background-color: var(--surface);
+    border: 1px solid var(--sage);
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+
+.species-card img {
+    display: block;
+    width: 100%;
+    height: 14rem;
+    object-fit: cover;
+}
+
+.species-card h3,
+.species-card p {
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+
+.species-card h3 {
+    color: var(--burgundy);
+}
+
+.species-card p:last-child {
+    margin-bottom: 1.5rem;
+}
+
 /* Footer */
 .site-footer {
     padding: 2rem 1rem;

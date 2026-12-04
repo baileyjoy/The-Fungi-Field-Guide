@@ -65,6 +65,14 @@ The Fungi Field Guide is a four page educational website for beginners intereste
 - Included a mushroom safety reminder.
 - Reused the site's navigation, skip link, and footer.
 
+- Styled the 6 mushroom cards using the site's existing color palette.
+- Used CSS Grid to organize the species cards.
+- Limited the desktop layout to three columns.
+- Added responsive breakpoints for tablet and mobile screens.
+- Used object-fit: cover to keep the photos consistent.
+- Check the layout by resizing the browser. 
+- Confirmed the cards rearranged as the screen gets smaller.
+
  # --- Testing ---
 Testing will be documented as the website is developed.
 
