@@ -73,6 +73,9 @@ The Fungi Field Guide is a four page educational website for beginners intereste
 - Check the layout by resizing the browser. 
 - Confirmed the cards rearranged as the screen gets smaller.
 
+- Added a Mycelium section to the Forest Ecology page.
+- Used semantic HTML and aria-labelledby the connect the section to its heading.
+
  # --- Testing ---
 Testing will be documented as the website is developed.
 
