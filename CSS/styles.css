@@ -492,6 +492,99 @@ main section {
 .ecology-section tbody tr:nth-child(even) {
     background: var(--parchment);
 }
+
+/* Field Journal */
+
+.journal-intro {
+    max-width: 65rem;
+    margin-inline: auto;
+    padding: clamp(1.5rem, 4vw, 3rem);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--ochre);
+    border-radius: var(--radius);
+}
+
+.journal-intro h2 {
+    margin-top: 0;
+    color: var(--burgundy);
+}
+
+.journal-intro p {
+    max-width: 70ch;
+}
+
+/* Observation form container */
+.journal-section {
+    max-width: 50rem;
+    margin-inline: auto;
+    padding: clamp(1.5rem, 4vw, 3rem);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 6px solid var(--sage);
+    border-radius: var(--radius);
+    box-shadow: 0 4px 12px rgb(52 44 38 / 8%);
+}
+
+.journal-section h2 {
+    margin-top: 0;
+    color: var(--forest);
+}
+
+.journal-section > p {
+    margin-bottom: 2rem;
+}
+
+/* Form Fields */
+.form-field {
+    margin-bottom: 1.5rem;
+}
+
+.form-field label {
+    display: block;
+    margin-bottom: 0.4rem;
+    color: var(--forest);
+    font-weight: 700;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+    display: block;
+    width: 100%;
+    padding: 0.85rem;
+    background: var(--parchment);
+    color: var(--ink);
+    border: 1px solid var(--border);
+    border-radius: 0.25rem;
+    font: inherit;
+}
+
+.form-field textarea {
+    resize: vertical;
+}
+
+.form-field input:hover,
+.form-field select:hover,
+.form-field textarea:hover {
+    border-color: var(--sage);
+}
+
+.form-field input:focus-visible,
+.form-field select:focus-visible,
+.form-field textarea:focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 3px;
+    border-color: var(--forest);
+}
+
+/* Form feedback */
+#form-message {
+    margin-top: 1.5rem;
+    font-weight: 700;
+    color: var(--forest);
+}
+
 /* Footer */
 .site-footer {
     padding: 2rem 1rem;

@@ -97,6 +97,10 @@ The Fungi Field Guide is a four page educational website for beginners intereste
 - Marked essential fields as required.
 - Included a live status region for future form feedback.
 
+- Styled the Field Journal using the shared woodland color palette.
+- Added consistent spacing, borders, and typography to form controls.
+- Added visible hover and keyboard focus styles.
+- Checked the form layout at different browser widths.
  # --- Testing ---
 Testing will be documented as the website is developed.
 
