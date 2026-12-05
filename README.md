@@ -129,6 +129,14 @@ Testing will be documented as the website is developed.
 - Confirmed form fields can be accessed using Tab.
 - Result: Passed. No keyboard navigation issues were observed.
 
+# ---HTML and CSS Validation---
+-Validated index.html, species.html, ecology.html, journal.html, in the W3C HTML validator.
+- Corrected the SVG namespace in ecology.html from https to http.
+- Final Result: All four pages passed with no HTML error
+
+- Validated css/styles.css using the W3C CSS validation.
+- Final result: passed with no CSS errors.
+
 # --- Accessibility Testing - Skip Link
  - Issue found: the skip to main content link was visible when the page loaded.
  - Fix: Updated the CSS to visually hide the link until it receives keyboard focus.
