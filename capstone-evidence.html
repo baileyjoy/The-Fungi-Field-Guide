@@ -11,6 +11,7 @@
             <p>The Fungi Field Guide</p>
         </header>
         <main>
+            <!-- Section 1: Project and URLS -->
             <section>
                 <h2>1. Project and URLs</h2>
                 <dl>
@@ -172,13 +173,34 @@
                 <h2>3. Focused Release Check</h2>
 
                 <ul>
-                    <li>HTML and CSS validation: [result]</li>
-                    <li>Published links and assets: [result]</li>
-                    <li>320 CSS pixels and 200% zoom: [result]</li>
-                    <li>Keyboard and visible focus: [result]</li>
-                    <li>Form labels, constraints, errors, and recovery: [result]</li>
-                    <li>Reduced motion and JavaScript unavailable: [result]</li>
-                    <li>Two current browsers: [result]</li>
+                    <li><strong>HTML and CSS validation:</strong>
+                        All four HTML pages were checked using the W3C HTML Validator.
+                        An incorrect SVG namespace was identified and corrected. 
+                        The shared CSS stylesheet was also validated.
+                        Final result: Passed.
+                    </li>
+                    <li><strong>Published links and assets:</strong>
+                        [result]</li>
+                    <li><strong>CSS pixels and 200% zoom:</strong>
+                        All four pages were tested at 320px and 200% browser zoom. The layout 
+                        remained readable, and no horizontal scrolling issues were observed.
+                        Results: Passed</li>
+                    <li><strong>Keyboard and visible focus:</strong>
+                        I tested keyboard navigation on all four pages, including the skip link, 
+                        navigation menu, links, and form fields. Keyboard controls and visible 
+                        focus indicators worked correctly. Result: Passed</li>
+                    <li><strong>Form labels, constraints, errors, and recovery:</strong>
+                        The Field Journal used labeled inputs and required fields. Browser validation 
+                        identifies missing required information and allows visitors to correct 
+                        their entries. The form is a demonstration and does not save information. </li>
+                    <li><strong>motion and JavaScript unavailable:</strong>
+                        I tested the website with reduced motion enabled and JS disabled.
+                        The website remained usable, and navigation links were still accessible.
+                        Result: Passed.</li>
+                    <li><strong>Two current browsers:</strong>
+                        All four pages were tested in Google Chrome and Safari. 
+                        Navigation, images, SVG graphics, tables, and the form worked as expected. 
+                        Result: Passed.</li>
                 </ul>
             </section>
 
@@ -196,24 +218,37 @@
 
                     <tbody>
                         <tr>
-                            <td>[What happened and under which condition]</td>
-                            <td>[Affected content, task, or user]</td>
-                            <td>[What changed]</td>
-                            <td>[Repeated condition and observed result]</td>
+                            <td>
+                                The SVG legend on the Forest Ecology page overlapped 
+                                parts of the illustration.
+                            </td>
+                            <td>The overlapping elements made the diagram harder to read and understand.</td>
+                            <td>I adjusted the SVG layout and moved the legend below the illustration.</td>
+                            <td>I refreshed the Forest Ecology page and checked the diagram again. 
+                                The legend was easier to read and no longer overlapped the illustration.
+                            </td>
                         </tr>
 
                         <tr>
-                            <td>[What happened and under which condition]</td>
-                            <td>[Affected content, task, or user]</td>
-                            <td>[What changed]</td>
-                            <td>[Repeated condition and observed result]</td>
+                            <td>The Forest Ecology content cards had incorrect spacing because of a CSS unit typo.</td>
+                            <td>The text appeared too close to the card borders, making the 
+                                content look crowded.
+                            </td>
+                            <td>I corrected the CSS padding declaration in the original stylesheet.</td>
+                            <td>I refreshed the page and checked the spacing again.
+                                The text had more room inside the cards.
+                            </td>
                         </tr>
 
                         <tr>
-                            <td>[What happened and under which condition]</td>
-                            <td>[Affected content, task, or user]</td>
-                            <td>[What changed]</td>
-                            <td>[Repeated condition and observed result]</td>
+                            <td>The HTML validator identified an incorrect SVG namespace in 
+                                ecology.html
+                            </td>
+                            <td>The incorrect namespace caused an HTML validation error.</td>
+                            <td>I changed the SVG namespace from https to http.</td>
+                            <td>I validated ecology.html again using the W3C HTML validator.
+                                The error was resolved, and the page passed validation.
+                            </td>
                         </tr>
                     </tbody>
                 </table>
@@ -221,26 +256,132 @@
 
             <section>
                 <h2>5. Screenshots</h2>
+                <figure>
+                    <img src="images/screenshots/ecology-320px-responsive.png"
+                    alt="Forest Ecology page at 320px showing the SVG diagram and data table"
+                    width="300">
+                    <figcaption>
+                        Figure 1. Forest Ecology page tested at 320 CSS pixels, demonstrating 
+                        the responsive layout, SVG diagram, and accessible data table.
+                    </figcaption>
+                </figure>
 
-                <p>
-                    [Insert two or three labeled screenshots.
-                     Connect each screenshot to a requirement, test, or repair.]
-                </p>
+                <figure>
+                    <img src="images/screenshots/journal-form-keyboard-focus.png"
+                    alt="Field Journal form with labeled fields and a visible focus indicator"
+                    width="300">
+                    <figcaption>
+                        Figure 2. Field Journal form showing labeled inputs, 
+                        required fields, and a visible keyboard focus indicator on 
+                        the Location field.
+                    </figcaption>
+                </figure>
             </section>
 
             <section>
                 <h2>6. Sources, Assets, and AI</h2>
                 <p>
                     <strong>MDN/official sources:</strong>
-                    [Concise list with links]
+                    <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
+                        MDN HTML
+                    </a>,
+                    <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
+                        MDN CSS
+                    </a>,
+                    <a href="https://developer.mozilla.org/en-US/docs/Web/Accessibility">
+                        MDN Accessibility
+                    </a>,
+                    <a href="https://validator.w3.org/nu/">
+                        W3C HTML Validator
+                    </a>,
+                    <a href="https://jigsaw.w3.org/css-validator/">
+                        W3C CSS Validator
+                    </a>.
                 </p>
                 <p>
                     <strong>Assets and licenses:</strong>
-                    [Asset, creator, source, license/permission, and modification]
+                    
+                    <li>
+                        Jack-o'-Lantern mushroom photograph by liz west.
+                        Source:
+                        <a href="https://commons.wikimedia.org/wiki/File:Jack_o_lantern_mushrooms.jpg">
+                            Wikimedia Commons
+                        </a>.
+                        Licensed under
+                        <a href="https://creativecommons.org/licenses/by/2.0/">
+                            CC BY 2.0
+                        </a>.
+                        Image resized for website use.
+                    </li>
+
+                <li>
+                    Morel mushroom photograph by jacilluch
+                    (Jacinta Lluch Valero).
+                    Source:
+                    <a href="https://commons.wikimedia.org/wiki/File:Morilla_-_Morchella_(8655750535).jpg">
+                        Wikimedia Commons
+                    </a>.
+                    Licensed under
+                    <a href="https://creativecommons.org/licenses/by-sa/2.0/">
+                        CC BY-SA 2.0
+                    </a>.
+                </li>
+
+                <li>
+                    Golden Chanterelle photograph by Andreas Kunze.
+                    Source:
+                    <a href="https://commons.wikimedia.org/wiki/File:2007-07-14_Cantharellus_cibarius.jpg">
+                        Wikimedia Commons
+                    </a>.
+                    Licensed under
+                    <a href="https://creativecommons.org/licenses/by-sa/3.0/">
+                        CC BY-SA 3.0
+                    </a>.
+                </li>
+
+                <li>
+                    Fly Agaric mushroom photograph by Ingmar
+                    (@visualsbying).
+                    Source:
+                    <a href="https://unsplash.com/photos/a-single-red-and-white-mushroom-in-autumn-forest-xxemhVfraEw">
+                        Unsplash
+                    </a>.
+                    Used under the
+                    <a href="https://unsplash.com/license">
+                        Unsplash License
+                    </a>.
+                </li>
+
+                <li>
+                    Mushroom photograph by [Photographer's Name].
+                    Source:
+                    <a href="https://unsplash.com/photos/a-group-of-mushrooms-growing-on-a-tree-stump-bXcdjb7oj38">
+                        Unsplash
+                    </a>.
+                    Used under the
+                    <a href="https://unsplash.com/license">
+                        Unsplash License
+                    </a>.
+                </li>
+
+                <li>
+                    Mushroom photograph by Rod Ramsell.
+                    Source:
+                    <a href="https://unsplash.com/photos/a-mushroom-growing-on-the-bark-of-a-tree-TdILTCOD5As">
+                        Unsplash
+                    </a>.
+                    Used under the
+                    <a href="https://unsplash.com/license">
+                        Unsplash License
+                    </a>.
+                </li>
                 </p>
                 <p>
                     <strong>AI disclosure:</strong>
-                    [State “No generative AI was used,” or document the tool, purpose, meaningful assistance, verification, and final decision.]
+                    I used limited AI assistance through ChatGPT to help with coding questions, and 
+                    troubleshooting. I used suggestions as a guide, reviewed and adjusted the code 
+                    to fit my project, and tested the website myself. I made the final design decisions 
+                    and verified my work through browser testing and HTML and CSS validation.
                 </p>
             </section>
         </main>
