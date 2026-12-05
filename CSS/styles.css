@@ -217,7 +217,7 @@ main section {
 }
 
 .action {
-    display: inline-block;
+    display: inline-flex;
     align-items: center;
     gap: 0.75rem;
     margin-top: 1rem;
@@ -244,7 +244,7 @@ main section {
         50% 0%,
         100% 50%,
         50% 100%,
-        0% 50%,
+        0% 50%
     );
 }
 
@@ -322,7 +322,7 @@ main section {
 
 .species-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 1.5rem;
     margin: 2rem 0;
     max-width: 65rem;
@@ -369,6 +369,129 @@ main section {
     margin-bottom: 1.5rem;
 }
 
+/* Forest Ecology */
+
+/* Page intro */
+.page-intro {
+    max-width: 70ch;
+    margin-inline: auto;
+    text-align: center;
+}
+
+.page-intro h1 {
+    color: var(--forest);
+    margin-block: 0.75rem 1rem;
+}
+
+.page-intro > p:last-child {
+    font-size: 1.15rem;
+}
+
+/* Ecology content sections */
+.ecology-section {
+    max-width: 65rem;
+    margin-inline: auto;
+    padding: clamp(1.5rem, 4vw, 3rem);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--sage);
+    border-radius: var(--radius);
+    box-shadow: 0 4px 12px rgb(52 44 38 / 8%);
+}
+
+.ecology-section h2{
+    margin-top: 0;
+    color: var(--burgundy);
+}
+
+.ecology-section p {
+    max-width: 70ch;
+}
+
+/* Forest photo */
+
+.ecology-section figure{
+    max-width: 30rem;
+    margin: 2rem auto 0;
+}
+.ecology-section figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+}
+
+.ecology-section figcaption,
+.network-figure figcaption {
+    margin-top: 0.75rem;
+    color: var(--ink);
+    font-size: 0.9rem;
+    font-style: italic;
+    text-align: center;
+}
+
+/* Mycelium SVG illustration */
+.network-figure {
+    max-width: 50rem;
+    margin: 3rem auto;
+    padding: 1.5rem;
+    background: var(--surface);
+    border: 2px solid var(--sage);
+    border-radius: var(--radius);
+    box-shadow: 0 4px 12px rgb(52 44 38 / 8%);
+}
+
+.network-figure svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: var(--parchment);
+    border-radius: 0.25rem;
+}
+
+/* Accessible comparison table */
+.table-wrapper {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+.ecology-section table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1.5rem;
+}
+
+.ecology-section caption {
+    padding: 0.75rem;
+    font-family: Georgia, serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--forest);
+    text-align: left;
+}
+
+.ecology-section th,
+.ecology-section td {
+    padding: 0.85rem;
+    border: 1px solid var(--border);
+    text-align: left;
+    vertical-align: top;
+}
+
+.ecology-section thead {
+    background: var(--forest);
+    color: var(--surface);
+}
+
+.ecology-section tbody th {
+    background: var(--parchment);
+    color: var(--forest);
+}
+
+.ecology-section tbody tr:nth-child(even) {
+    background: var(--parchment);
+}
 /* Footer */
 .site-footer {
     padding: 2rem 1rem;

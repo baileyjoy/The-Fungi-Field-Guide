@@ -87,6 +87,11 @@ The Fungi Field Guide is a four page educational website for beginners intereste
 - Added an accessible SVG title and description.
 - Used a viewbox to support responsive scaling.
 
+- Styled the Forest Ecology page using the shared design system.
+- Added framed content sections, photo styling, and SVG presentation.
+- Styled the accessible comparison table with clear headers and alternating rows.
+- Reviewed the responsive layout and corrected the Species Library grid.
+
  # --- Testing ---
 Testing will be documented as the website is developed.
 
