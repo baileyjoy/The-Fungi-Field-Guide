@@ -92,6 +92,11 @@ The Fungi Field Guide is a four page educational website for beginners intereste
 - Styled the accessible comparison table with clear headers and alternating rows.
 - Reviewed the responsive layout and corrected the Species Library grid.
 
+- Created the Field Journal observation form.
+- Added labeled date, text, select, and textarea controls.
+- Marked essential fields as required.
+- Included a live status region for future form feedback.
+
  # --- Testing ---
 Testing will be documented as the website is developed.
 

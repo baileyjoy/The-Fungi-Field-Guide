@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Record mushroom observations, habitats, and discoveries in The Fungi Field Guide's nature journal.">
+
+    <title>Field Journal | The Fungi Field Guide</title>
+</head>
+
+<body>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/navigation.js" defer></script>
+</head>
+<body>
+        <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <a class="brand" href="index.html">The Fungi Field Guide</a>
+
+        <nav aria-label="Primary navigation">
+            <button class="menu-button" type="button"
+                aria-controls="primary-nav"
+                aria-expanded="false" hidden>
+            Menu
+            </button>
+
+            <ul class="nav-list" id="primary-nav">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="species.html">Species Library</a></li>
+                    <li><a href="ecology.html">Forest Ecology</a></li>
+                    <li><a href="journal.html" aria-current="page">Field Journal</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main id="main">
+        <section class="page-intro">
+            <p class="eyebrow">The Fungi Field Guide</p>
+
+            <h1>Record Your Discoveries!</h1>
+
+            <p>
+                Every walk through the woods is an opportunity to discover something new.
+                Use this field journal to record the mushrooms you observe, where you find them,
+                and what makes each one unique.
+            </p>
+        </section>
+
+        <section class="journal-intor"
+        aria-labelledby="journal-heading">
+
+        <h2 id="journal-heading">Notes from the Forest</h2>
+
+        <p>
+            You don't need to identify every mushroom to appreciate it. Take your time, 
+            observe its surroundings, and record the details that catch your attention.
+        </p>
+
+        <p>
+            Remember to observe mushrooms without tasting them. Never rely on photographs 
+            or this journal to determine whether a mushroom is safe to eat.
+        </p>
+
+        </section>
+
+        <section class="journal-section"
+        aria-labelledby="observation-heading">
+
+        <h2 id="obseraction-heading">Your Field Notes</h2>
+
+        <p>
+            Record the details of your discovery below. Fields marked with an 
+            asterisk (*) are required.
+        </p>
+
+        <form id="observation-form">
+
+            <div class="form-field">
+                <label for="observation-date">
+                    Date of Observation *
+                </label>
+
+                <input type="date"
+                    id="observation-date"
+                    name="observation-date"
+                    required>
+            </div>
+
+            <div class="form-field">
+                <label for="location">
+                    Location *
+                </label>
+
+                <input type="text"
+                id="location"
+                name="location"
+                placeholder="Example: Woodland trail"
+                autocomplete="off"
+                required>
+            </div>
+
+            <div class="form-field">
+                <label for="habitat">
+                    Habitat
+                </label>
+                
+                <select id="habitat"  name="habitat">
+                    <option value="">
+                        Select a habitat
+                    </option>
+                    <option value="forest-floor">
+                        Forest Floor
+                    </option>
+                    <option value="fallen-log">
+                        Fallen Log
+                    </option>
+                    <option value="living-tree">
+                        Living Tree
+                    </option>
+                    <option value="grassland">
+                        Grassland
+                    </option>
+                    <option value="other">
+                        Other
+                    </option>
+                </select>
+            </div>
+
+            <div class="form-field">
+                <label for="appearance">
+                    Mushroom Appearance *
+                </label>
+
+                <textarea id="appearance"
+                name="appearance"
+                rows="4"
+                placeholder="Describe the color, shape, size, and other details you noticed."
+                required></textarea>
+            </div>
+
+            <div class="form-field">
+                <label for="notes">
+                    Additional Notes
+                </label>
+
+                <textarea id="notes"
+                    name="notes"
+                    rows="4"
+                    placeholder="What else did you notice?"></textarea>
+            </div>
+
+            <button class="action" type="submit">
+                Save Observation
+            </button>
+
+            <p id="form-message"
+                role="status"
+                aria-live="polite"></p>
+
+        </form>
+
+        </section>
+    </main>
+</body>
+</html>
