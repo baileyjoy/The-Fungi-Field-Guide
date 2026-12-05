@@ -104,6 +104,31 @@ The Fungi Field Guide is a four page educational website for beginners intereste
  # --- Testing ---
 Testing will be documented as the website is developed.
 
+### Responsive Layout and Zoom Testing
+**Browser: Google Chrome
+
+# --- 320px Width Testing ---
+- Tested all four pages at a 320px viewport width.
+- Text remained readable.
+- Images and page content fit within the viewport.
+- No horizontal scrolling or layout problems were observed.
+- Result: Pass.
+
+# --- 200% Zoom Test ---
+- Tested all four pages at 200% browser zoom.
+- Text and page content remained readable.
+- No layout problems were observed.
+- Result: Passed. 
+
+# --- Keyboard Accessibility Testing ---
+- Tested keyboard navigation across all four pages.
+- Confirmed the skip link can be accessed using Tab.
+- Confirmed navigation links can be reached and activated.
+- Verified that keyboard focus indicators are visible.
+- Tested the responsive menu using the keyboard.
+- Confirmed form fields can be accessed using Tab.
+- Result: Passed. No keyboard navigation issues were observed.
+
 # --- Accessibility Testing - Skip Link
  - Issue found: the skip to main content link was visible when the page loaded.
  - Fix: Updated the CSS to visually hide the link until it receives keyboard focus.
