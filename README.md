@@ -83,6 +83,10 @@ The Fungi Field Guide is a four page educational website for beginners intereste
 - Included a table caption, row and column headers.
 - Added a wrapper to support responsive table styling.
 
+- Created an original inline SVG illustration of tree roots and fungal mycelium.
+- Added an accessible SVG title and description.
+- Used a viewbox to support responsive scaling.
+
  # --- Testing ---
 Testing will be documented as the website is developed.
 
