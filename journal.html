@@ -74,7 +74,8 @@
             asterisk (*) are required.
         </p>
 
-        <form id="observation-form">
+        <form id="observation-form"
+            onsubmit="return false;">
 
             <div class="form-field">
                 <label for="observation-date">
@@ -151,12 +152,8 @@
             </div>
 
             <button class="action" type="submit">
-                Save Observation
+                Review Entry
             </button>
-
-            <p id="form-message"
-                role="status"
-                aria-live="polite"></p>
 
         </form>
 
